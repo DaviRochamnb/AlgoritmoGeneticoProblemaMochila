@@ -1,0 +1,6 @@
+com\mycompany\problemamochila_algoritmogenetico\Problema\Mochila.class
+com\mycompany\problemamochila_algoritmogenetico\Problema\Cromossomo.class
+com\mycompany\problemamochila_algoritmogenetico\Solucao\AlgoritmoGenetico.class
+com\mycompany\problemamochila_algoritmogenetico\Solucao\main.class
+com\mycompany\problemamochila_algoritmogenetico\Problema\Objeto.class
+com\mycompany\problemamochila_algoritmogenetico\Problema\Populacao.class
